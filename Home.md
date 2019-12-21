@@ -12,7 +12,7 @@ We push to this GitHub repository very frequently. We utilize [Travis CI](https:
 We are a public high school team from Rockville, Maryland in the Greater DC region. We got Fifth Place Overall at GCER in 2019.
 
 ## Authors
-This repository was written in Python 2 by Jaxon Lee, Lucas F., Tristan U., James Espericueta, Jawad Hanif, Emmet G., Xavier Y., Oliver V., Mortimer S., Michael M., Jesse Abinsay, and Axel Carmona.
+This repository was written in Python 2 by Jaxon Lee, Lucas F., Tristan U., James Espericueta, Jawad Hanif, Emmet G., Oliver V., and Michael M.
 
 ## YouTube videos
 *In progress*
