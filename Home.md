@@ -15,10 +15,7 @@ We are a public high school team from Rockville, Maryland in the Greater DC regi
 This repository was written in Python 2 by Jaxon Lee, Lucas F., Tristan U., James Espericueta, Jawad Hanif, Emmet G., Oliver V., and Michael M.
 
 ## YouTube videos
-*In progress*
-
-### A playlist of our GCER run can be found here:
-[![GCER run playlist](https://user-images.githubusercontent.com/32310846/61647618-ba6a6300-ac7b-11e9-92e3-5b0b56fc8f6d.jpg)](https://www.youtube.com/playlist?list=PLHr7k6PYIhe8yl8XwFye5FfPcTaZi4kAM)
+*No spotlight at the moment, you can check out our past videos [here](../wiki/Videos)!*
 
 ## Robots
 *In progress*
@@ -36,4 +33,4 @@ Our logo was designed by Theo Pauwels. Check out more of his cool designs [here]
 [<img src="https://user-images.githubusercontent.com/30140104/60640251-3d726900-9df4-11e9-9439-dfdf5f983b0a.png" width="250">](https://shop.spreadshirt.com/Rockville-Merch/)
 
 ## Other Videos
-You can find them [here](../wiki/Other-Videos)
+You can find them [here](../wiki/Videos)
